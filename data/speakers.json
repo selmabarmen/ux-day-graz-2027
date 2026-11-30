@@ -1,4 +1,5 @@
-[
+{
+  "speakers":[
   {
     "slug": "alex-berger",
     "name": "Alex Berger",
@@ -87,3 +88,4 @@
 
   
 ]
+}
