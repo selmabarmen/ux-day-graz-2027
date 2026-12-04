@@ -1,5 +1,6 @@
-baseURL = "/"
-locale = 'en-us'
+languageCode = 'en-gb'
 title = 'UX Day Graz 2027'
-relativeURLs = false
-canonifyURLs = false
+relativeURLs = true
+disableKinds = ['taxonomy', 'term', 'RSS']
+cleanDestinationDir = true
+removePathAccents = true
