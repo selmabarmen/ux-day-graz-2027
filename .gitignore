@@ -1,0 +1,11 @@
+# Hugo generated output and local build state
+/public/
+/.hugo_build.lock
+
+# Local environment files
+.env
+
+# Editor and operating-system files
+.DS_Store
+Thumbs.db
+.vscode/

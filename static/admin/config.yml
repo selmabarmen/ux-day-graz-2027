@@ -1,7 +1,7 @@
 
 backend:
   name: git-gateway
-  branch: cms-showcase
+  branch: cms
 
 local_backend: true
 
@@ -67,6 +67,6 @@ collections:
                 widget: "boolean"
                 default: false
 
-              - label: "Image"
+              - label: "Image (convert to AVIF before publishing)"
                 name: "image"
                 widget: "image"
