@@ -1,91 +1,88 @@
 {
-  "speakers":[
-  {
-    "slug": "alex-berger",
-    "name": "Alex Berger",
-    "role": "UX Designer & Web Developer",
-    "company": "CreativePixel Studio, Graz",
-    "roles": "Speaker, Volunteer",
-    "bio": "Alex Berger is a UX designer and web developer from Graz, Austria. He enjoys creating simple and user-friendly websites.",
-    "additionalBio": "He is passionate about technology, design, and improving digital experiences. In his free time, he enjoys photography, travelling, and learning new skills.",
-    "talk": "Designing simple interfaces",
-    "example": false,
-    "image": "images/alex-berger.jpg",
-    "website": "#",
-    "social": "@alex-berger"
-  },
-  {
-    "slug": "jane-smith",
-    "name": "Jane Smith",
-    "role": "Accessibility Designer",
-    "company": "Inclusive Web Lab, Vienna",
-    "roles": "Speaker",
-    "bio": "Jane is an example speaker created for this student website. Her example session introduces accessibility principles for digital interfaces.",
-    "additionalBio": "The session discusses readable text, keyboard navigation and clear labels.",
-    "talk": "Accessibility in everyday design",
-    "example": true,
-    "image": "images/jane-smith.jpg",
-    "website": "#",
-    "social": "@jane-smith"
-  },
-  {
-    "slug": "john-miller",
-    "name": "John Miller",
-    "role": "UX Researcher",
-    "company": "Human Insights Group, Graz",
-    "roles": "Speaker",
-    "bio": "John is an example speaker created for this student website. His example session focuses on understanding what people need from digital services.",
-    "additionalBio": "The session covers interviews, observation and testing early design ideas with users.",
-    "talk": "Understanding user needs",
-    "example": true,
-    "image": "images/john-miller.jpg",
-    "website": "#",
-    "social": "@john-miller"
-    
-  },
-  {
-    "slug": "james-wood",
-    "name": "James Wood",
-    "role": "Web Developer",
-    "company": "Tech Solutions",
-    "roles": "Speaker",
-    "bio": "James is a web developer who enjoys building websites.",
-    "additionalBio": "The session covers coding and moderns websites. ",
-    "talk": "Building modern websites",
-    "example": true,
-    "image": "images/james-wood.jpg",
-    "website": "#",
-    "social": "@james-wood"
-  },
-  {
-    "slug": "emma-wilson",
-    "name": "Emma Wilson",
-    "role": "Project Manager",
-    "company": "Digital Agency",
-    "roles": "Speaker",
-    "bio": "Emma is a project manager who helps teams plan and complete successful digital projects.",
-    "additionalBio": "The session covers teamwork.",
-    "talk": "Managing successful projects.",
-    "example": true,
-    "image": "images/emma-wilson.jpg",
-    "website": "#",
-    "social": "@Emma-wilson"
-  },
-  {
-    "slug": "daniel-smith",
-    "name": "Daniel Smith",
-    "role": "Digital Marketing Specialist",
-    "company": "Innovation Agency",
-    "roles": "Speaker",
-    "bio": "Daniel is a digital marketing specialist, with a big passion for user interface. ",
-    "additionalBio": "The session covers the value of a good user interface for digital marketing.",
-    "talk": "Understanding digital marketing",
-    "example": true,
-    "image": "images/daniel-smith.jpg",
-    "website": "#",
-    "social": "@daniel-smith"
-  }
-
-  
-]
+  "speakers": [
+    {
+      "additionalBio": "He is passionate about technology, design, and improving digital experiences. In his free time, he enjoys photography, travelling, and learning new skills.",
+      "bio": "Alex Berger is a UX designer and web developer from Graz, Austria. He enjoys creating simple and user-friendly websites. Alex also enjoy playing chess",
+      "example": false,
+      "name": "Alex Berger",
+      "slug": "alex-berger",
+      "talk": "Designing simple interfaces",
+      "social": "@alex-berger",
+      "role": "UX Designer & Web Developer",
+      "website": "#",
+      "image": "images/alex-berger.avif",
+      "company": "CreativePixel Studio, Graz",
+      "roles": "Speaker, Volunteer"
+    },
+    {
+      "additionalBio": "The session discusses readable text, keyboard navigation and clear labels.",
+      "bio": "Jane is an example speaker created for this student website. Her example session introduces accessibility principles for digital interfaces.",
+      "example": true,
+      "name": "Jane Smith",
+      "slug": "jane-smith",
+      "talk": "Accessibility in everyday design",
+      "social": "@jane-smith",
+      "role": "Accessibility Designer",
+      "website": "#",
+      "image": "images/jane-smith.avif",
+      "company": "Inclusive Web Lab, Vienna",
+      "roles": "Speaker"
+    },
+    {
+      "additionalBio": "The session covers interviews, observation and testing early design ideas with users.",
+      "bio": "John is an example speaker created for this student website. His example session focuses on understanding what people need from digital services.",
+      "example": true,
+      "name": "John Miller",
+      "slug": "john-miller",
+      "talk": "Understanding user needs",
+      "social": "@john-miller",
+      "role": "UX Researcher",
+      "website": "#",
+      "image": "images/john-miller.avif",
+      "company": "Human Insights Group, Graz",
+      "roles": "Speaker"
+    },
+    {
+      "additionalBio": "The session covers coding and moderns websites. ",
+      "bio": "James is a web developer who enjoys building websites.",
+      "example": true,
+      "name": "James Wood",
+      "slug": "james-wood",
+      "talk": "Building modern websites",
+      "social": "@james-wood",
+      "role": "Web Developer",
+      "website": "#",
+      "image": "images/james-wood.avif",
+      "company": "Tech Solutions",
+      "roles": "Speaker"
+    },
+    {
+      "additionalBio": "The session covers teamwork.",
+      "bio": "Emma is a project manager who helps teams plan and complete successful digital projects.",
+      "example": true,
+      "name": "Emma Wilson",
+      "slug": "emma-wilson",
+      "talk": "Managing successful projects.",
+      "social": "@Emma-wilson",
+      "role": "Project Manager",
+      "website": "#",
+      "image": "images/emma-wilson.avif",
+      "company": "Digital Agency",
+      "roles": "Speaker"
+    },
+    {
+      "additionalBio": "The session covers the value of a good user interface for digital marketing.",
+      "bio": "Daniel is a digital marketing specialist, with a big passion for user interface. ",
+      "example": true,
+      "name": "Daniel Smith",
+      "slug": "daniel-smith",
+      "talk": "Understanding digital marketing",
+      "social": "@daniel-smith",
+      "role": "Digital Marketing Specialist",
+      "website": "#",
+      "image": "images/daniel-smith.avif",
+      "company": "Innovation Agency",
+      "roles": "Speaker"
+    }
+  ]
 }
