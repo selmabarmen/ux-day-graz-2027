@@ -1,93 +1,139 @@
-# ux-graz-2027
+# UX Day Graz 2027
 
+Website for UX Day Graz 2027, built with [Hugo](https://gohugo.io/). The site uses relative URLs so it can be deployed at the root of a domain or inside a subfolder such as `/uxday/2027/`.
 
+## Requirements
 
-## Getting started
+- [Hugo Extended](https://gohugo.io/installation/)
+- [Git](https://git-scm.com/)
+- A modern web browser
 
-To make it easy for you to get started with GitLab, here's a list of recommended next steps.
+Node.js is optional and is only needed for the local Decap CMS backend.
 
-Already a pro? Just edit this README.md and make it your own. Want to make it easy? [Use the template at the bottom](#editing-this-readme)!
+## Install Hugo
 
-## Add your files
+### Windows
 
-* [Create](https://docs.gitlab.com/user/project/repository/web_editor/#create-a-file) or [upload](https://docs.gitlab.com/user/project/repository/web_editor/#upload-a-file) files
-* [Add files using the command line](https://docs.gitlab.com/topics/git/add_files/#add-files-to-a-git-repository) or push an existing Git repository with the following command:
+Install Hugo Extended with WinGet:
 
+```powershell
+winget install Hugo.Hugo.Extended
 ```
-cd existing_repo
-git remote add origin https://gitlab.tugraz.at/3B72819D3EAC57D0/ux-graz-2027.git
-git branch -M main
-git push -uf origin main
+
+### macOS
+
+```bash
+brew install hugo
 ```
 
-## Integrate with your tools
+### Linux
 
-* [Set up project integrations](https://gitlab.tugraz.at/3B72819D3EAC57D0/ux-graz-2027/-/settings/integrations)
+Follow the [official Hugo installation guide](https://gohugo.io/installation/linux/) and install the Extended edition.
 
-## Collaborate with your team
+Verify the installation:
 
-* [Invite team members and collaborators](https://docs.gitlab.com/user/project/members/)
-* [Create a new merge request](https://docs.gitlab.com/user/project/merge_requests/creating_merge_requests/)
-* [Automatically close issues from merge requests](https://docs.gitlab.com/user/project/issues/managing_issues/#closing-issues-automatically)
-* [Enable merge request approvals](https://docs.gitlab.com/user/project/merge_requests/approvals/)
-* [Set auto-merge](https://docs.gitlab.com/user/project/merge_requests/auto_merge/)
+```bash
+hugo version
+```
 
-## Test and Deploy
+## Getting Started
 
-Use the built-in continuous integration in GitLab.
+Clone the repository and enter the project folder:
 
-* [Get started with GitLab CI/CD](https://docs.gitlab.com/ci/quick_start/)
-* [Analyze your code for known vulnerabilities with Static Application Security Testing (SAST)](https://docs.gitlab.com/user/application_security/sast/)
-* [Deploy to Kubernetes, Amazon EC2, or Amazon ECS using Auto Deploy](https://docs.gitlab.com/topics/autodevops/requirements/)
-* [Use pull-based deployments for improved Kubernetes management](https://docs.gitlab.com/user/clusters/agent/)
-* [Set up protected environments](https://docs.gitlab.com/ci/environments/protected_environments/)
+```bash
+git clone <repository-url>
+cd ux-graz-2027
+```
 
-***
+Check that Hugo is installed:
 
-# Editing this README
+```bash
+hugo version
+```
 
-When you're ready to make this README your own, just edit this file and use the handy template below (or feel free to structure it however you want - this is just a starting point!). Thanks to [makeareadme.com](https://www.makeareadme.com/) for this template.
+## Local Development
 
-## Suggestions for a good README
+Start the development server:
 
-Every project is different, so consider which of these sections apply to yours. The sections used in the template are suggestions for most open source projects. Also keep in mind that while a README can be too long and detailed, too long is better than too short. If you think your README is too long, consider utilizing another form of documentation rather than cutting out information.
+```bash
+hugo server
+```
 
-## Name
-Choose a self-explaining name for your project.
+The site is available at [http://localhost:1313/](http://localhost:1313/). Hugo watches the source files and rebuilds the site automatically.
 
-## Description
-Let people know what your project can do specifically. Provide context and add a link to any reference visitors might be unfamiliar with. A list of Features or a Background subsection can also be added here. If there are alternatives to your project, this is a good place to list differentiating factors.
+To include draft content:
 
-## Badges
-On some READMEs, you may see small images that convey metadata, such as whether or not all the tests are passing for the project. You can use Shields to add some to your README. Many services also have instructions for adding a badge.
+```bash
+hugo server --buildDrafts
+```
 
-## Visuals
-Depending on what you are making, it can be a good idea to include screenshots or even a video (you'll frequently see GIFs rather than actual videos). Tools like ttygif can help, but check out Asciinema for a more sophisticated method.
+## Build
 
-## Installation
-Within a particular ecosystem, there may be a common way of installing things, such as using Yarn, NuGet, or Homebrew. However, consider the possibility that whoever is reading your README is a novice and would like more guidance. Listing specific steps helps remove ambiguity and gets people to using your project as quickly as possible. If it only runs in a specific context like a particular programming language version or operating system or has dependencies that have to be installed manually, also add a Requirements subsection.
+Generate the static website:
 
-## Usage
-Use examples liberally, and show the expected output if you can. It's helpful to have inline the smallest example of usage that you can demonstrate, while providing links to more sophisticated examples if they are too long to reasonably include in the README.
+```bash
+hugo build
+```
 
-## Support
-Tell people where they can go to for help. It can be any combination of an issue tracker, a chat room, an email address, etc.
+The generated site is written to `public/`. This folder is created by the build and is not stored in the repository.
 
-## Roadmap
-If you have ideas for releases in the future, it is a good idea to list them in the README.
+## Project Structure
 
-## Contributing
-State if you are open to contributions and what your requirements are for accepting them.
+```text
+ux-graz-2027/
+├── hugo.toml                 # Hugo configuration
+├── content/                  # Site content and generated sections
+├── data/                     # Speaker and event data
+├── layouts/                  # Hugo templates and partials
+├── assets/                   # Assets processed by Hugo
+├── static/                   # Files copied directly to public/
+│   ├── admin/                # Decap CMS configuration
+│   └── images/               # Speaker photos in AVIF format
+├── i18n/                     # Translation resources
+├── themes/                   # Available theme files
+├── .github/workflows/        # GitHub Pages deployment workflow
+└── public/                   # Generated output; ignored by Git
+```
 
-For people who want to make changes to your project, it's helpful to have some documentation on how to get started. Perhaps there is a script that they should run or some environment variables that they need to set. Make these steps explicit. These instructions could also be useful to your future self.
+## Updating Content
 
-You can also document commands to lint the code or run tests. These steps help to ensure high code quality and reduce the likelihood that the changes inadvertently break something. Having instructions for running tests is especially helpful if it requires external setup, such as starting a Selenium server for testing in a browser.
+Speaker information is stored in [`data/speakers.json`](data/speakers.json). Adding a speaker automatically creates a speaker page during the next Hugo build.
 
-## Authors and acknowledgment
-Show your appreciation to those who have contributed to the project.
+The Decap CMS is available at `/admin/` while the local server is running. To enable local CMS editing, run this in a second terminal:
 
-## License
-For open source projects, say how it is licensed.
+```bash
+npx decap-server
+```
 
-## Project status
-If you have run out of energy or time for your project, put a note at the top of the README saying that development has slowed down or stopped completely. Someone may choose to fork your project or volunteer to step in as a maintainer or owner, allowing your project to keep going. You can also make an explicit request for maintainers.
+## Images
+
+Speaker photos are served as AVIF. Convert new photos with [ImageMagick](https://imagemagick.org/):
+
+```bash
+magick photo.jpg -auto-orient -resize '800x800>' -strip -quality 60 photo.avif
+```
+
+Place the AVIF file in `static/images/` and update its filename in `data/speakers.json`.
+
+## Hugo Configuration
+
+The important settings in `hugo.toml` are:
+
+```toml
+languageCode = 'en-gb'
+title = 'UX Day Graz 2027'
+relativeURLs = true
+disableKinds = ['taxonomy', 'term', 'RSS']
+cleanDestinationDir = true
+removePathAccents = true
+```
+
+These settings produce relative links, remove unused taxonomy/RSS output, clean stale build files, and remove accents from generated paths.
+
+## Deployment
+
+Every push to the `main` branch triggers `.github/workflows/hugo.yml`. The workflow runs `hugo build --minify` and deploys the generated `public/` folder to GitHub Pages.
+
+## Licence
+
+This project is licensed under the [MIT Licence](LICENSE).
