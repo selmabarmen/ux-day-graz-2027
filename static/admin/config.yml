@@ -1,0 +1,72 @@
+
+backend:
+  name: git-gateway
+  branch: cms
+
+local_backend: true
+
+publish_mode: simple
+
+media_folder: "static/images"
+public_folder: "images"
+
+collections:
+  - name: "conference"
+    label: "Conference"
+    editor:
+      preview: false
+
+    files:
+      - name: "speakers"
+        label: "Speakers"
+        file: "data/speakers.json"
+        format: "json"
+
+        fields:
+          - name: "speakers"
+            label: "Speakers"
+            widget: "list"
+            summary: "{{fields.name}}"
+
+            fields:
+              - label: "Slug"
+                name: "slug"
+                widget: "string"
+
+              - label: "Name"
+                name: "name"
+                widget: "string"
+
+              - label: "Job Title"
+                name: "role"
+                widget: "string"
+
+              - label: "Company"
+                name: "company"
+                widget: "string"
+
+              - label: "Conference Roles"
+                name: "roles"
+                widget: "string"
+
+              - label: "Biography"
+                name: "bio"
+                widget: "text"
+
+              - label: "Additional Biography"
+                name: "additionalBio"
+                widget: "text"
+                required: false
+
+              - label: "Talk Title"
+                name: "talk"
+                widget: "string"
+
+              - label: "Example Speaker"
+                name: "example"
+                widget: "boolean"
+                default: false
+
+              - label: "Image (convert to AVIF before publishing)"
+                name: "image"
+                widget: "image"

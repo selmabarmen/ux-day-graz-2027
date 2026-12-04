@@ -1,4 +1,4 @@
-{{ range hugo.Data.speakers }}
+{{ range hugo.Data.speakers.speakers }}
   {{ $.AddPage (dict
     "path" .slug
     "title" .name
