@@ -1,6 +1,5 @@
-
 {{ define "main" }}
-{{ $registration := site.Data.event.registrationPage }}
+{{ $registration := hugo.Data.event.registrationPage }}
 
 <h1 class="page-heading">
   {{ $registration.heading }}
@@ -28,11 +27,6 @@
       </article>
     {{ end }}
   </div>
-
-  <a href="{{ $registration.backButtonHref | relURL }}"
-     class="btn-primary">
-    {{ $registration.backButtonLabel }}
-  </a>
 
 </section>
 {{ end }}
