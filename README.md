@@ -120,11 +120,11 @@ Place the AVIF file in `static/images/` and update its filename in `data/speaker
 The important settings in `hugo.toml` are:
 
 ```toml
-languageCode = 'en-gb'
+locale = 'en-gb'
 title = 'UX Day Graz 2027'
 relativeURLs = true
 disableKinds = ['taxonomy', 'term', 'RSS']
-cleanDestinationDir = true
+build.cleanDestinationDir.enable = true
 removePathAccents = true
 ```
 
